@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T10:39:17+08:00",
+  "fetched_at": "2026-11-30T10:55:39+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,105 +16,105 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-15&enddt=2026-11-29",
       "ok": true,
-      "detail": "HTTP 200, 60 KB in 96 ms"
+      "detail": "HTTP 200, 60 KB in 147 ms"
     },
     {
       "name": "Earnings radar, page 2",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-15&enddt=2026-11-29&from=100",
       "ok": true,
-      "detail": "HTTP 200, 60 KB in 59 ms"
+      "detail": "HTTP 200, 60 KB in 161 ms"
     },
     {
       "name": "Earnings radar, page 3",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-15&enddt=2026-11-29&from=200",
       "ok": true,
-      "detail": "HTTP 200, 60 KB in 127 ms"
+      "detail": "HTTP 200, 60 KB in 144 ms"
     },
     {
       "name": "Earnings radar, page 4",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-15&enddt=2026-11-29&from=300",
       "ok": true,
-      "detail": "HTTP 200, 17 KB in 65 ms"
+      "detail": "HTTP 200, 17 KB in 144 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 30 ms"
+      "detail": "HTTP 200, 148 KB in 168 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 28 ms"
+      "detail": "HTTP 200, 156 KB in 184 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 32 ms"
+      "detail": "HTTP 200, 153 KB in 172 ms"
     },
     {
-      "name": "1847 Holdings LLC filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1599407/000121390026121118/index.json",
+      "name": "AIB Data Centers Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/2070542/000121390026120948/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 607 ms"
+      "detail": "HTTP 200, 1 KB in 187 ms"
     },
     {
-      "name": "1847 Holdings LLC press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1599407/000121390026121118/ea031227301ex99-1.htm",
+      "name": "AIB Data Centers Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/2070542/000121390026120948/ea031247901ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 34 KB in 42 ms"
+      "detail": "HTTP 200, 140 KB in 107 ms"
     },
     {
-      "name": "Cue Biopharma, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1645460/000119312526463741/index.json",
+      "name": "INVO Fertility, Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1417926/000149315226052109/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 25 ms"
+      "detail": "HTTP 200, 1 KB in 74 ms"
     },
     {
-      "name": "Cue Biopharma, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1645460/000119312526463741/cue-ex99_1.htm",
+      "name": "INVO Fertility, Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1417926/000149315226052109/ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 222 KB in 49 ms"
+      "detail": "HTTP 200, 117 KB in 85 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 41 ms"
+      "detail": "HTTP 200, 3,175 KB in 274 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 260 ms"
+      "detail": "HTTP 200, 4,447 KB in 333 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 21 ms"
+      "detail": "HTTP 200, 2,745 KB in 258 ms"
     },
     {
-      "name": "1847 Holdings LLC company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001599407.json",
+      "name": "AIB Data Centers Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002070542.json",
       "ok": true,
-      "detail": "HTTP 200, 2,251 KB in 2502 ms"
+      "detail": "HTTP 200, 120 KB in 320 ms"
     },
     {
-      "name": "Cue Biopharma, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001645460.json",
+      "name": "INVO Fertility, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001417926.json",
       "ok": true,
-      "detail": "HTTP 200, 1,227 KB in 566 ms"
+      "detail": "HTTP 200, 2,140 KB in 743 ms"
     }
   ],
   "files": [
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001599407.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001645460.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001417926.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0002070542.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
@@ -122,9 +122,9 @@
     "efts.sec.gov_search-index_from100.json",
     "efts.sec.gov_search-index_from200.json",
     "efts.sec.gov_search-index_from300.json",
-    "www.sec.gov_Archives_edgar_data_1599407_000121390026121118_ea031227301ex99-1.htm",
-    "www.sec.gov_Archives_edgar_data_1599407_000121390026121118_index.json",
-    "www.sec.gov_Archives_edgar_data_1645460_000119312526463741_cue-ex99_1.htm",
-    "www.sec.gov_Archives_edgar_data_1645460_000119312526463741_index.json"
+    "www.sec.gov_Archives_edgar_data_1417926_000149315226052109_ex99-1.htm",
+    "www.sec.gov_Archives_edgar_data_1417926_000149315226052109_index.json",
+    "www.sec.gov_Archives_edgar_data_2070542_000121390026120948_ea031247901ex99-1.htm",
+    "www.sec.gov_Archives_edgar_data_2070542_000121390026120948_index.json"
   ]
 }
