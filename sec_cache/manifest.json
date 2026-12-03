@@ -1,118 +1,106 @@
 {
-  "fetched_at": "2026-12-03T00:59:57+08:00",
+  "fetched_at": "2026-12-04T04:58:03+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-11-18",
-    "end": "2026-12-02",
+    "start": "2026-11-19",
+    "end": "2026-12-03",
     "first_run": false,
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 16,
-  "answered": 16,
+  "requests": 14,
+  "answered": 14,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-18&enddt=2026-12-02",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-19&enddt=2026-12-03",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 100 ms"
+      "detail": "HTTP 200, 59 KB in 98 ms"
     },
     {
       "name": "Earnings radar, page 2",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-18&enddt=2026-12-02&from=100",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-19&enddt=2026-12-03&from=100",
       "ok": true,
-      "detail": "HTTP 200, 53 KB in 87 ms"
+      "detail": "HTTP 200, 54 KB in 48 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 96 ms"
+      "detail": "HTTP 200, 148 KB in 73 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 104 ms"
+      "detail": "HTTP 200, 156 KB in 24 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 115 ms"
+      "detail": "HTTP 200, 153 KB in 19 ms"
     },
     {
-      "name": "DONALDSON Co INC filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/29644/000002964426000130/index.json",
+      "name": "Citi Trends Inc filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318484/000110465926133049/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 54 ms"
+      "detail": "HTTP 200, 1 KB in 788 ms"
     },
     {
-      "name": "DONALDSON Co INC filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/29644/000002964426000130/0000029644-26-000130-index.htm",
+      "name": "Citi Trends Inc press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318484/000110465926133049/tm2630856d1_ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 369 ms"
+      "detail": "HTTP 200, 177 KB in 2361 ms"
     },
     {
-      "name": "DONALDSON Co INC press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/29644/000002964426000130/a991pr20261031.htm",
+      "name": "American National Group Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1039828/000103982826000024/index.json",
       "ok": true,
-      "detail": "HTTP 200, 374 KB in 36 ms"
+      "detail": "HTTP 200, 4 KB in 404 ms"
     },
     {
-      "name": "JACOBS SOLUTIONS INC. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/52988/000162828026075492/index.json",
+      "name": "American National Group Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1039828/000103982826000024/a2026-09x30ex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 35 ms"
-    },
-    {
-      "name": "JACOBS SOLUTIONS INC. filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/52988/000162828026075492/0001628280-26-075492-index.htm",
-      "ok": true,
-      "detail": "HTTP 200, 10 KB in 99 ms"
-    },
-    {
-      "name": "JACOBS SOLUTIONS INC. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/52988/000162828026075492/jfy2026q4earningsrelease.htm",
-      "ok": true,
-      "detail": "HTTP 200, 603 KB in 147 ms"
+      "detail": "HTTP 200, 1,502 KB in 898 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 155 ms"
+      "detail": "HTTP 200, 3,175 KB in 44 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 196 ms"
+      "detail": "HTTP 200, 4,447 KB in 22 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 139 ms"
+      "detail": "HTTP 200, 2,745 KB in 23 ms"
     },
     {
-      "name": "DONALDSON Co INC company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000029644.json",
+      "name": "Citi Trends Inc company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318484.json",
       "ok": true,
-      "detail": "HTTP 200, 3,609 KB in 167 ms"
+      "detail": "HTTP 200, 2,134 KB in 248 ms"
     },
     {
-      "name": "JACOBS SOLUTIONS INC. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000052988.json",
+      "name": "American National Group Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001039828.json",
       "ok": true,
-      "detail": "HTTP 200, 4,341 KB in 167 ms"
+      "detail": "HTTP 200, 4,857 KB in 107 ms"
     }
   ],
   "files": [
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000029644.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000052988.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001039828.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001318484.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
     "data.sec.gov_submissions_CIK0001018724.json",
@@ -120,11 +108,9 @@
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
     "efts.sec.gov_search-index_from100.json",
-    "www.sec.gov_Archives_edgar_data_29644_000002964426000130_0000029644-26-000130-index.htm",
-    "www.sec.gov_Archives_edgar_data_29644_000002964426000130_a991pr20261031.htm",
-    "www.sec.gov_Archives_edgar_data_29644_000002964426000130_index.json",
-    "www.sec.gov_Archives_edgar_data_52988_000162828026075492_0001628280-26-075492-index.htm",
-    "www.sec.gov_Archives_edgar_data_52988_000162828026075492_index.json",
-    "www.sec.gov_Archives_edgar_data_52988_000162828026075492_jfy2026q4earningsrelease.htm"
+    "www.sec.gov_Archives_edgar_data_1039828_000103982826000024_a2026-09x30ex991.htm",
+    "www.sec.gov_Archives_edgar_data_1039828_000103982826000024_index.json",
+    "www.sec.gov_Archives_edgar_data_1318484_000110465926133049_index.json",
+    "www.sec.gov_Archives_edgar_data_1318484_000110465926133049_tm2630856d1_ex99-1.htm"
   ]
 }
