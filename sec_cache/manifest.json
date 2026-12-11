@@ -1,130 +1,116 @@
 {
-  "fetched_at": "2026-12-10T17:56:40+08:00",
+  "fetched_at": "2026-12-11T18:52:19+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-11-26",
-    "end": "2026-12-10",
+    "start": "2026-11-27",
+    "end": "2026-12-11",
     "first_run": false,
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 16,
-  "answered": 16,
+  "requests": 14,
+  "answered": 14,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-26&enddt=2026-12-10",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-27&enddt=2026-12-11",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 323 ms"
+      "detail": "HTTP 200, 59 KB in 138 ms"
     },
     {
       "name": "Earnings radar, page 2",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-26&enddt=2026-12-10&from=100",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-27&enddt=2026-12-11&from=100",
       "ok": true,
-      "detail": "HTTP 200, 35 KB in 486 ms"
+      "detail": "HTTP 200, 46 KB in 47 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 160 ms"
+      "detail": "HTTP 200, 148 KB in 115 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 40 ms"
+      "detail": "HTTP 200, 156 KB in 53 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 38 ms"
+      "detail": "HTTP 200, 153 KB in 119 ms"
     },
     {
-      "name": "Zumiez Inc filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1318008/000117184326007891/index.json",
+      "name": "COMTECH TELECOMMUNICATIONS CORP /DE/ filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/23197/000002319726000134/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 61 ms"
+      "detail": "HTTP 200, 1 KB in 155 ms"
     },
     {
-      "name": "Zumiez Inc filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/1318008/000117184326007891/0001171843-26-007891-index.htm",
+      "name": "COMTECH TELECOMMUNICATIONS CORP /DE/ press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/23197/000002319726000134/fy27q1ex991earningsrelease.htm",
       "ok": true,
-      "detail": "HTTP 200, 9 KB in 85 ms"
+      "detail": "HTTP 200, 307 KB in 49 ms"
     },
     {
-      "name": "Zumiez Inc press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1318008/000117184326007891/exh_991.htm",
+      "name": "VEEVA SYSTEMS INC filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1393052/000139305226000046/index.json",
       "ok": true,
-      "detail": "HTTP 200, 146 KB in 58 ms"
+      "detail": "HTTP 200, 1 KB in 40 ms"
     },
     {
-      "name": "Cerence Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1768267/000162828026076471/index.json",
+      "name": "VEEVA SYSTEMS INC press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1393052/000139305226000046/veev-20261031xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 5 KB in 45 ms"
-    },
-    {
-      "name": "Cerence Inc. filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/1768267/000162828026076471/0001628280-26-076471-index.htm",
-      "ok": true,
-      "detail": "HTTP 200, 22 KB in 48 ms"
-    },
-    {
-      "name": "Cerence Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1768267/000162828026076471/cerenceaiq4fy26pressrele.htm",
-      "ok": true,
-      "detail": "HTTP 200, 46 KB in 51 ms"
+      "detail": "HTTP 200, 389 KB in 57 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 73 ms"
+      "detail": "HTTP 200, 3,175 KB in 210 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 55 ms"
+      "detail": "HTTP 200, 4,447 KB in 187 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 313 ms"
+      "detail": "HTTP 200, 2,745 KB in 115 ms"
     },
     {
-      "name": "Zumiez Inc company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318008.json",
+      "name": "COMTECH TELECOMMUNICATIONS CORP /DE/ company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000023197.json",
       "ok": true,
-      "detail": "HTTP 200, 2,775 KB in 410 ms"
+      "detail": "HTTP 200, 3,875 KB in 258 ms"
     },
     {
-      "name": "Cerence Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001768267.json",
+      "name": "VEEVA SYSTEMS INC company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001393052.json",
       "ok": true,
-      "detail": "HTTP 200, 1,685 KB in 145 ms"
+      "detail": "HTTP 200, 2,842 KB in 243 ms"
     }
   ],
   "files": [
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000023197.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001318008.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001393052.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001768267.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
     "efts.sec.gov_search-index_from100.json",
-    "www.sec.gov_Archives_edgar_data_1318008_000117184326007891_0001171843-26-007891-index.htm",
-    "www.sec.gov_Archives_edgar_data_1318008_000117184326007891_exh_991.htm",
-    "www.sec.gov_Archives_edgar_data_1318008_000117184326007891_index.json",
-    "www.sec.gov_Archives_edgar_data_1768267_000162828026076471_0001628280-26-076471-index.htm",
-    "www.sec.gov_Archives_edgar_data_1768267_000162828026076471_cerenceaiq4fy26pressrele.htm",
-    "www.sec.gov_Archives_edgar_data_1768267_000162828026076471_index.json"
+    "www.sec.gov_Archives_edgar_data_1393052_000139305226000046_index.json",
+    "www.sec.gov_Archives_edgar_data_1393052_000139305226000046_veev-20261031xex991.htm",
+    "www.sec.gov_Archives_edgar_data_23197_000002319726000134_fy27q1ex991earningsrelease.htm",
+    "www.sec.gov_Archives_edgar_data_23197_000002319726000134_index.json"
   ]
 }
