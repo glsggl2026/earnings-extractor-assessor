@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15T23:22:22+08:00",
+  "fetched_at": "2026-12-15T23:41:16+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,91 +16,91 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-01&enddt=2026-12-15",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 754 ms"
+      "detail": "HTTP 200, 59 KB in 64 ms"
     },
     {
       "name": "Earnings radar, page 2",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-01&enddt=2026-12-15&from=100",
       "ok": true,
-      "detail": "HTTP 200, 57 KB in 978 ms"
+      "detail": "HTTP 200, 57 KB in 66 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 190 ms"
+      "detail": "HTTP 200, 148 KB in 18 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 70 ms"
+      "detail": "HTTP 200, 156 KB in 17 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 81 ms"
+      "detail": "HTTP 200, 153 KB in 18 ms"
     },
     {
       "name": "American Outdoor Brands, Inc. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1808997/000180899726000060/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 289 ms"
+      "detail": "HTTP 200, 1 KB in 63 ms"
     },
     {
       "name": "American Outdoor Brands, Inc. filing index page",
       "url": "https://www.sec.gov/Archives/edgar/data/1808997/000180899726000060/0001808997-26-000060-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 227 ms"
+      "detail": "HTTP 200, 10 KB in 145 ms"
     },
     {
       "name": "American Outdoor Brands, Inc. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1808997/000180899726000060/aout-20261202xexx991.htm",
       "ok": true,
-      "detail": "HTTP 200, 262 KB in 170 ms"
+      "detail": "HTTP 200, 262 KB in 89 ms"
     },
     {
       "name": "COSTCO WHOLESALE CORP /NEW filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/index.json",
       "ok": true,
-      "detail": "HTTP 200, 3 KB in 85 ms"
+      "detail": "HTTP 200, 3 KB in 22 ms"
     },
     {
       "name": "COSTCO WHOLESALE CORP /NEW press release",
       "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm",
       "ok": true,
-      "detail": "HTTP 200, 118 KB in 249 ms"
+      "detail": "HTTP 200, 118 KB in 28 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 112 ms"
+      "detail": "HTTP 200, 3,175 KB in 27 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 161 ms"
+      "detail": "HTTP 200, 4,447 KB in 24 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 92 ms"
+      "detail": "HTTP 200, 2,745 KB in 22 ms"
     },
     {
       "name": "American Outdoor Brands, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001808997.json",
       "ok": true,
-      "detail": "HTTP 200, 1,154 KB in 128 ms"
+      "detail": "HTTP 200, 1,154 KB in 62 ms"
     },
     {
       "name": "COSTCO WHOLESALE CORP /NEW company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000909832.json",
       "ok": true,
-      "detail": "HTTP 200, 3,613 KB in 168 ms"
+      "detail": "HTTP 200, 3,613 KB in 21 ms"
     }
   ],
   "files": [
