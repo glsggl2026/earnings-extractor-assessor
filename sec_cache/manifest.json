@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-19T08:52:32+08:00",
+  "fetched_at": "2026-12-20T07:49:51+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-12-04",
-    "end": "2026-12-18",
+    "start": "2026-12-05",
+    "end": "2026-12-19",
     "first_run": false,
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
@@ -14,103 +14,103 @@
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-04&enddt=2026-12-18",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-05&enddt=2026-12-19",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 121 ms"
+      "detail": "HTTP 200, 59 KB in 68 ms"
     },
     {
       "name": "Earnings radar, page 2",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-04&enddt=2026-12-18&from=100",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-05&enddt=2026-12-19&from=100",
       "ok": true,
-      "detail": "HTTP 200, 44 KB in 162 ms"
+      "detail": "HTTP 200, 42 KB in 23 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 134 ms"
+      "detail": "HTTP 200, 148 KB in 43 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 171 ms"
+      "detail": "HTTP 200, 156 KB in 22 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 119 ms"
+      "detail": "HTTP 200, 153 KB in 22 ms"
     },
     {
-      "name": "Forward Industries, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/38264/000168316826009621/index.json",
+      "name": "VIRCO MFG CORPORATION filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/751365/000162828026077670/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 95 ms"
+      "detail": "HTTP 200, 2 KB in 156 ms"
     },
     {
-      "name": "Forward Industries, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/38264/000168316826009621/forward_ex9901.htm",
+      "name": "VIRCO MFG CORPORATION press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/751365/000162828026077670/exhibit991q310312026pressr.htm",
       "ok": true,
-      "detail": "HTTP 200, 154 KB in 64 ms"
+      "detail": "HTTP 200, 118 KB in 34 ms"
     },
     {
-      "name": "Stitch Fix, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1576942/000162828026078398/index.json",
+      "name": "NORDSON CORP filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/72331/000007233126000085/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 61 ms"
+      "detail": "HTTP 200, 1 KB in 28 ms"
     },
     {
-      "name": "Stitch Fix, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1576942/000162828026078398/exhibit991-q127.htm",
+      "name": "NORDSON CORP press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/72331/000007233126000085/ndsn-20261213xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 180 KB in 69 ms"
+      "detail": "HTTP 200, 396 KB in 45 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 189 ms"
+      "detail": "HTTP 200, 3,175 KB in 52 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 221 ms"
+      "detail": "HTTP 200, 4,447 KB in 115 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 194 ms"
+      "detail": "HTTP 200, 2,745 KB in 26 ms"
     },
     {
-      "name": "Forward Industries, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000038264.json",
+      "name": "VIRCO MFG CORPORATION company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000751365.json",
       "ok": true,
-      "detail": "HTTP 200, 2,358 KB in 248 ms"
+      "detail": "HTTP 200, 2,660 KB in 24 ms"
     },
     {
-      "name": "Stitch Fix, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001576942.json",
+      "name": "NORDSON CORP company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000072331.json",
       "ok": true,
-      "detail": "HTTP 200, 1,687 KB in 414 ms"
+      "detail": "HTTP 200, 3,300 KB in 27 ms"
     }
   ],
   "files": [
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000038264.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000072331.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000751365.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001576942.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
     "efts.sec.gov_search-index_from100.json",
-    "www.sec.gov_Archives_edgar_data_1576942_000162828026078398_exhibit991-q127.htm",
-    "www.sec.gov_Archives_edgar_data_1576942_000162828026078398_index.json",
-    "www.sec.gov_Archives_edgar_data_38264_000168316826009621_forward_ex9901.htm",
-    "www.sec.gov_Archives_edgar_data_38264_000168316826009621_index.json"
+    "www.sec.gov_Archives_edgar_data_72331_000007233126000085_index.json",
+    "www.sec.gov_Archives_edgar_data_72331_000007233126000085_ndsn-20261213xex991.htm",
+    "www.sec.gov_Archives_edgar_data_751365_000162828026077670_exhibit991q310312026pressr.htm",
+    "www.sec.gov_Archives_edgar_data_751365_000162828026077670_index.json"
   ]
 }
