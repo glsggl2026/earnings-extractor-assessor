@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T08:21:30+08:00",
+  "fetched_at": "2026-12-19T08:52:32+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,85 +16,85 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-04&enddt=2026-12-18",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 404 ms"
+      "detail": "HTTP 200, 59 KB in 121 ms"
     },
     {
       "name": "Earnings radar, page 2",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-04&enddt=2026-12-18&from=100",
       "ok": true,
-      "detail": "HTTP 200, 44 KB in 317 ms"
+      "detail": "HTTP 200, 44 KB in 162 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 37 ms"
+      "detail": "HTTP 200, 148 KB in 134 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 22 ms"
+      "detail": "HTTP 200, 156 KB in 171 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 20 ms"
+      "detail": "HTTP 200, 153 KB in 119 ms"
     },
     {
       "name": "Forward Industries, Inc. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/38264/000168316826009621/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 364 ms"
+      "detail": "HTTP 200, 1 KB in 95 ms"
     },
     {
       "name": "Forward Industries, Inc. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/38264/000168316826009621/forward_ex9901.htm",
       "ok": true,
-      "detail": "HTTP 200, 154 KB in 30 ms"
+      "detail": "HTTP 200, 154 KB in 64 ms"
     },
     {
       "name": "Stitch Fix, Inc. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1576942/000162828026078398/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 86 ms"
+      "detail": "HTTP 200, 1 KB in 61 ms"
     },
     {
       "name": "Stitch Fix, Inc. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1576942/000162828026078398/exhibit991-q127.htm",
       "ok": true,
-      "detail": "HTTP 200, 180 KB in 32 ms"
+      "detail": "HTTP 200, 180 KB in 69 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 46 ms"
+      "detail": "HTTP 200, 3,175 KB in 189 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 55 ms"
+      "detail": "HTTP 200, 4,447 KB in 221 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 33 ms"
+      "detail": "HTTP 200, 2,745 KB in 194 ms"
     },
     {
       "name": "Forward Industries, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000038264.json",
       "ok": true,
-      "detail": "HTTP 200, 2,358 KB in 222 ms"
+      "detail": "HTTP 200, 2,358 KB in 248 ms"
     },
     {
       "name": "Stitch Fix, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001576942.json",
       "ok": true,
-      "detail": "HTTP 200, 1,687 KB in 156 ms"
+      "detail": "HTTP 200, 1,687 KB in 414 ms"
     }
   ],
   "files": [
