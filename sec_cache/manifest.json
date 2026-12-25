@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-24T09:51:37+08:00",
+  "fetched_at": "2026-12-25T09:14:18+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-12-09",
-    "end": "2026-12-23",
+    "start": "2026-12-10",
+    "end": "2026-12-24",
     "first_run": false,
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
@@ -14,103 +14,103 @@
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-09&enddt=2026-12-23",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-10&enddt=2026-12-24",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 1097 ms"
+      "detail": "HTTP 200, 60 KB in 124 ms"
     },
     {
       "name": "Earnings radar, page 2",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-09&enddt=2026-12-23&from=100",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-10&enddt=2026-12-24&from=100",
       "ok": true,
-      "detail": "HTTP 200, 35 KB in 1072 ms"
+      "detail": "HTTP 200, 22 KB in 80 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 114 ms"
+      "detail": "HTTP 200, 148 KB in 110 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 38 ms"
+      "detail": "HTTP 200, 156 KB in 86 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 51 ms"
+      "detail": "HTTP 200, 153 KB in 58 ms"
     },
     {
-      "name": "Tianci International, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1557798/000168316826009512/index.json",
+      "name": "RH filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528849/000110465926136370/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 411 ms"
+      "detail": "HTTP 200, 2 KB in 144 ms"
     },
     {
-      "name": "Tianci International, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1557798/000168316826009512/tianci_ex9901.htm",
+      "name": "RH press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528849/000110465926136370/rh-ex99d2.htm",
       "ok": true,
-      "detail": "HTTP 200, 93 KB in 133 ms"
+      "detail": "HTTP 200, 1,053 KB in 181 ms"
     },
     {
-      "name": "GENERAL MILLS INC filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/40704/000162828026079908/index.json",
+      "name": "LAKELAND INDUSTRIES INC filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/798081/000119312526493181/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 139 ms"
+      "detail": "HTTP 200, 3 KB in 107 ms"
     },
     {
-      "name": "GENERAL MILLS INC press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/40704/000162828026079908/a20261217ex99.htm",
+      "name": "LAKELAND INDUSTRIES INC press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/798081/000119312526493181/lake-ex99_1.htm",
       "ok": true,
-      "detail": "HTTP 200, 781 KB in 241 ms"
+      "detail": "HTTP 200, 905 KB in 164 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 59 ms"
+      "detail": "HTTP 200, 3,175 KB in 124 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 60 ms"
+      "detail": "HTTP 200, 4,447 KB in 152 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 233 ms"
+      "detail": "HTTP 200, 2,745 KB in 136 ms"
     },
     {
-      "name": "Tianci International, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001557798.json",
+      "name": "RH company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001528849.json",
       "ok": true,
-      "detail": "HTTP 200, 1,199 KB in 440 ms"
+      "detail": "HTTP 200, 3,155 KB in 401 ms"
     },
     {
-      "name": "GENERAL MILLS INC company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000040704.json",
+      "name": "LAKELAND INDUSTRIES INC company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000798081.json",
       "ok": true,
-      "detail": "HTTP 200, 4,439 KB in 54 ms"
+      "detail": "HTTP 200, 2,663 KB in 123 ms"
     }
   ],
   "files": [
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000040704.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000798081.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001557798.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001528849.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
     "efts.sec.gov_search-index_from100.json",
-    "www.sec.gov_Archives_edgar_data_1557798_000168316826009512_index.json",
-    "www.sec.gov_Archives_edgar_data_1557798_000168316826009512_tianci_ex9901.htm",
-    "www.sec.gov_Archives_edgar_data_40704_000162828026079908_a20261217ex99.htm",
-    "www.sec.gov_Archives_edgar_data_40704_000162828026079908_index.json"
+    "www.sec.gov_Archives_edgar_data_1528849_000110465926136370_index.json",
+    "www.sec.gov_Archives_edgar_data_1528849_000110465926136370_rh-ex99d2.htm",
+    "www.sec.gov_Archives_edgar_data_798081_000119312526493181_index.json",
+    "www.sec.gov_Archives_edgar_data_798081_000119312526493181_lake-ex99_1.htm"
   ]
 }
